@@ -33,6 +33,22 @@ terraform plan
 terraform apply
 ```
 
+### terraform-test
+
+- **Resource Group**: `rg-terraform-test` (West Europe)
+- **Container Apps Environment** with Log Analytics
+- **Worker**: `tangent-worker` (0–2 replicas, scales to zero)
+- **Web Service**: `tangent-web-service` (0–2 replicas, scales to zero)
+- **No budget** — ephemeral sandbox environment
+
+```bash
+cd terraform-test
+cp terraform.tfvars.example terraform.tfvars   # fill in image tags
+terraform init
+terraform plan
+terraform apply
+```
+
 ## Shared Modules
 
 | Module                         | Description                              |
