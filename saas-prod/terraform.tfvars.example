@@ -1,0 +1,2 @@
+worker_image = "your-registry.azurecr.io/tangent-worker:latest"
+web_image    = "your-registry.azurecr.io/tangent-web:latest"
